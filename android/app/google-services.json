@@ -1,0 +1,31 @@
+
+
+{
+  "project_info": {
+    "project_number": "392173836463",
+    "project_id": "whatshap1-7ef74",
+    "storage_bucket": "whatshap1-7ef74.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:392173836463:android:726b55aead2fe8f6335c5a",
+        "android_client_info": {
+          "package_name": "com.example.whatshapui"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBldSaLztctVb3qsMI6CwKIoHvm2G5dMRI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
